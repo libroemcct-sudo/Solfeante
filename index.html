@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solfeante - Método EMCCT</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="logo-container">
+            <i class="fas fa-music fa-2x" style="color: var(--primary)"></i>
+            <h2 style="font-weight: 800; letter-spacing: -1px;">SOLFEANTE</h2>
+        </div>
+        <nav class="nav-menu">
+            <div class="nav-item active" data-view="dashboard"><i class="fas fa-home"></i> Inicio</div>
+            <div class="nav-item" data-view="teoria"><i class="fas fa-book"></i> Teoría</div>
+            <div class="nav-item" data-view="ritmo"><i class="fas fa-drum"></i> Ritmo</div>
+            <div class="nav-item" data-view="lectura-notas"><i class="fas fa-lines-leaning"></i> Lectura de Notas</div>
+            <div class="nav-item" data-view="dictados"><i class="fas fa-ear-listen"></i> Dictados</div>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <header>
+            <h2 id="current-view-title">Inicio</h2>
+            <div class="user-profile"><i class="fas fa-user-circle fa-lg"></i></div>
+        </header>
+
+        <div class="content-area">
+            <section id="dashboard" class="view-section active">
+                <h1>Bienvenido a Solfeante</h1>
+                <p style="color: var(--text-muted)">Selecciona un módulo en el menú para comenzar.</p>
+            </section>
+
+            <section id="teoria" class="view-section">
+                <h1>Teoría Musical</h1>
+                <div class="exercises-grid">
+                    <div class="exercise-card">
+                        <h3>Las Notas y el Pentagrama</h3>
+                        <p>Conceptos básicos de posición.</p>
+                        <button class="btn">Empezar Lección</button>
+                    </div>
+                </div>
+            </section>
+            
+            </div>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
